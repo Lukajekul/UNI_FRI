@@ -1,0 +1,3 @@
+class SlikovnaDatoteka extends Datoteke {
+    
+}
